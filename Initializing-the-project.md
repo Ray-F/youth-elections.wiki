@@ -3,7 +3,7 @@ When creating a fresh copy of this repository, you can do the following to quick
 
 ### 1) Download nodeJS
 Link: https://nodejs.org/en/download/
-or through `brew install node` on MacOS, `sudo apt-get nodejs` on Linux
+or through `brew install node` on MacOS (if you use brew), `sudo apt-get nodejs` on Linux
 
 ### 2) Clone repository to local folder
 Repository link: https://github.com/Ray-F/youth-elections.git
