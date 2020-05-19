@@ -1,11 +1,14 @@
-### Download node
+### 1) Download nodeJS
 Link: https://nodejs.org/en/download/
 or through `brew install node` on MacOS, `sudo apt-get nodejs` on Linux
 
-### Clone repository to local folder
+### 2) Clone repository to local folder
+Repository link: https://github.com/Ray-F/youth-elections.git
 
 
-### Run `npm install` to get dependencies and modules
+### 3) Download and installing project dependencies
+Run `npm install`
 
 
-### Run `npm start` to start your local development server (default http://localhost:3000).
+### 4) Starting development environment
+Run `npm start` to start your local development server (default http://localhost:3000).
