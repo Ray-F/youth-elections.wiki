@@ -1,5 +1,6 @@
 ### Download node
 Link: https://nodejs.org/en/download/
+or through `brew install node` on MacOS, `sudo apt-get nodejs` on Linux
 
 ### Clone repository to local folder
 
