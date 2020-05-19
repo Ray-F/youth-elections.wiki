@@ -1,3 +1,6 @@
+When creating a fresh copy of this repository, you can do the following to quickly get started.
+
+
 ### 1) Download nodeJS
 Link: https://nodejs.org/en/download/
 or through `brew install node` on MacOS, `sudo apt-get nodejs` on Linux
